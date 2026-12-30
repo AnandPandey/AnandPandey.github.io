@@ -111,6 +111,12 @@ html:has(#cvbox[open]){overflow:hidden}
 .cv-side .cv-acts{margin:0;justify-content:flex-start}
 @media(max-width:760px){.cv-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+#work,#skills,#journey{min-height:0;padding-block:84px 0}
+.sheet.box{overflow:hidden;padding-inline:clamp(14px,3vw,36px)}
+.sheet.box:hover{translate:none}
+.sheet.box h2,.sheet.box .role{width:fit-content;margin-inline:auto;text-align:center}
+</style>
 </head>
 <body>
 <div id="glow"></div>
@@ -209,6 +215,7 @@ nav a.on{background:var(--accent);color:var(--on)}
 .arrows{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:1.5rem}
 </style>
 <section id="work">
+  <div class="sheet box">
   <h2>Things I've built</h2>
   <div class="stage" id="stage"><div class="ring" id="ring">
     <article class="card"><img class="shot" src="poshlearn.webp" alt="Screenshot of POSH Learn"><h3>POSH Learn</h3><p>AI-assisted POSH training and compliance for organizations in India, with scenario lessons, certificates and an HR dashboard.</p><small>AI assistant, English, Hindi and Hinglish</small><div class="go"><a class="btn" href="https://github.com/amansingh1207/POSHLearn" target="_blank" rel="noopener">GitHub</a><a class="btn solid" href="https://app.poshlearn.in/" target="_blank" rel="noopener">Live site</a></div></article>
@@ -220,6 +227,7 @@ nav a.on{background:var(--accent);color:var(--on)}
     <article class="card"><img class="shot" src="calc.webp" alt="Screenshot of CalcInterpreter"><h3>CalcInterpreter</h3><p>An expression interpreter with lexing, parsing, operator precedence and evaluation.</p><small>Java, data structures and algorithms</small><div class="go"><a class="btn" href="https://github.com/AnandPandey/Calc-Interpreter" target="_blank" rel="noopener">GitHub</a><a class="btn solid" href="https://calc-interpreter.onrender.com/" target="_blank" rel="noopener">Live demo</a></div></article>
   </div></div>
   <div class="arrows"><button id="prev">Previous project</button><button id="pause">Pause rotation</button><button id="next" class="btn solid">Next project</button></div>
+  </div>
 </section>
 
 <style>
@@ -227,8 +235,10 @@ nav a.on{background:var(--accent);color:var(--on)}
 #globe span{position:absolute;left:50%;top:50%;font-weight:700;font-size:clamp(.8rem,2.4vw,1.05rem);white-space:nowrap;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:.35rem .9rem}
 </style>
 <section id="skills">
+  <div class="sheet box">
   <h2>My skills</h2>
   <div id="globe"><span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Flask</span><span>Django</span><span>Spring Boot</span><span>REST APIs</span><span>OAuth</span><span>Salesforce</span><span>PostgreSQL</span><span>MySQL</span><span>Prisma</span><span>Git</span><span>Docker</span><span>Linux</span><span>GitHub Actions</span><span>Selenium</span><span>Pandas</span><span>NumPy</span></div>
+  </div>
 </section>
 
 <style>
@@ -239,6 +249,7 @@ nav a.on{background:var(--accent);color:var(--on)}
 @media(max-width:760px){.work{grid-template-columns:1fr}}
 </style>
 <section id="journey">
+  <div class="sheet box">
   <h2>Experience</h2>
   <p class="role">Software Engineering Intern at Beans.ai, 2026</p>
   <ul class="work">
@@ -254,6 +265,7 @@ nav a.on{background:var(--accent);color:var(--on)}
     <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 1h13l-3 4 3 4H5"/></svg><h3>ESSoC</h3><p class="big"><b style="font-size:2rem;line-height:1.15">Open source contributor</b></p>Joined ESSoC to build on real codebases and sharpen the craft of collaboration: clear pull requests, thoughtful code review and steady improvement.</li>
     <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Data structures and algorithms</h3><p class="big"><b class="num">~400</b> LeetCode problems</p>Solved, plus NeetCode's Blind 75 and NeetCode 150.</li>
   </ul>
+  </div>
 </section>
 
 <style>
