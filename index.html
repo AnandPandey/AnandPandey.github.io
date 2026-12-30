@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Full-stack developer and B.Tech CS student. Projects, open source work and contact.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://anandpandey.github.io/">
+<meta property="og:title" content="Anand Kumar Pandey, Portfolio"><meta property="og:description" content="Full-stack developer and B.Tech CS student. Projects, open source work and contact.">
+<meta property="og:image" content="https://anandpandey.github.io/preview.png"><meta name="twitter:card" content="summary_large_image">
+<title>Anand Kumar Pandey, Portfolio</title>
+<meta name="claude:search" content="The personal portfolio of Anand Kumar Pandey, a full-stack software engineer. It has a spotlight that follows the pointer, a giant headline behind a photo, a 3D project carousel, a spinning skill globe, internship experience and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120f22;--panel:#1d1936;--line:#38315e;--ink:#f4f1ff;--mute:#aaa3cc;--accent:#ffb020;--on:#160f02}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,.num{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:.92}
+h2{font-size:clamp(3rem,9vw,6.5rem);text-transform:uppercase;margin-bottom:2rem}
+section{min-height:80vh;padding:110px max(24px,calc((100vw - 1100px)/2)) 60px;position:relative}
+a{color:inherit}
+button,.btn{font:700 .95rem Figtree,sans-serif;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:.65rem 1.2rem;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.solid{background:var(--accent);color:var(--on);border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#glow{position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(420px circle at var(--x,50%) var(--y,35%),color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+.card,.work li,.chip{--mx:50%;--my:0%}
+.work li{transition:translate .3s,border-color .3s,box-shadow .3s}
+.chip{transition:scale .3s,border-color .3s,box-shadow .3s}
+.card:hover,.work li:hover,.chip:hover{background:radial-gradient(280px circle at var(--mx) var(--my),color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%),var(--panel);border-color:var(--accent);box-shadow:0 18px 50px color-mix(in srgb,var(--accent) 30%,transparent)}
+.card:hover{scale:1.05}
+.work li:hover{translate:0 -8px}
+.chip:hover{scale:1.08}
+.card .shot{transition:filter .3s}
+.card:hover .shot{filter:saturate(1.35) brightness(1.12)}
+</style>
+<style>
+h2{width:fit-content;max-width:100%;background:linear-gradient(95deg,var(--ink) 25%,var(--accent) 70%,#ff7aa2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{display:flex;align-items:center;gap:14px}
+.role::before{content:"";flex:none;width:44px;height:6px;border-radius:9px;background:linear-gradient(90deg,var(--accent),#ff7aa2)}
+#journey .work li{--c:#ffb020;position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-top:4px solid var(--c);border-left-width:1px;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 22%,var(--panel)),var(--panel) 65%)}
+#journey .work li:nth-child(2){--c:#ff7aa2}#journey .work li:nth-child(3){--c:#4fd6c0}#journey .work li:nth-child(4){--c:#a893ff}
+#journey .work+.role+.work li:nth-child(1){--c:#6cb6ff}#journey .work+.role+.work li:nth-child(2){--c:#c9e265}#journey .work+.role+.work li:nth-child(3){--c:#ff8a5c}#journey .work+.role+.work li:nth-child(4){--c:#e58bff}
+#journey .work li::after{content:"";position:absolute;right:-50px;top:-50px;width:140px;height:140px;border-radius:50%;background:var(--c);opacity:.13;transition:scale .5s}
+#journey .work li:hover::after{scale:1.7}
+#journey .work li:hover{background:radial-gradient(300px circle at var(--mx) var(--my),color-mix(in srgb,var(--c) 38%,transparent),transparent 70%),var(--panel);border-color:var(--c);box-shadow:0 18px 50px color-mix(in srgb,var(--c) 35%,transparent)}
+.ico{width:48px;height:48px;padding:11px;margin-bottom:.9rem;border-radius:14px;background:var(--c);fill:none;stroke:#150f26;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:rotate .3s,scale .3s}
+#journey .work li:hover .ico{rotate:-8deg;scale:1.12}
+#journey .work h3{color:var(--c);font-size:1.25rem}
+#journey .work a{color:var(--c);font-weight:700}
+.big{display:flex;align-items:baseline;gap:10px;font-weight:700;margin:.2rem 0 .4rem}
+.big b{font-size:4rem;color:var(--ink)}
+</style>
+<style>
+.sheet,.bar{--mx:50%;--my:0%}
+.sheet{padding:clamp(20px,4vw,48px);border-radius:30px;border:1px solid var(--line);border-top:4px solid var(--accent);background:linear-gradient(150deg,color-mix(in srgb,var(--accent) 12%,var(--panel)),var(--panel) 55%);transition:translate .35s,border-color .35s,box-shadow .35s}
+#home .bar{transition:translate .35s,border-color .35s,box-shadow .35s}
+.sheet:hover,#home .bar:hover{translate:0 -8px;border-color:var(--accent);background:radial-gradient(420px circle at var(--mx) var(--my),color-mix(in srgb,var(--accent) 24%,transparent),transparent 70%),var(--panel);box-shadow:0 24px 70px color-mix(in srgb,var(--accent) 30%,transparent)}
+.sheet .facts dt,.sheet .facts dd{transition:background .25s,color .25s;padding-inline:.6rem}
+.sheet .facts dt:hover,.sheet .facts dt:hover+dd,.sheet .facts dt:has(+dd:hover),.sheet .facts dd:hover{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink)}
+.sheet .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.sheet .stats div{padding:14px;border-radius:16px;background:var(--bg);border:1px solid var(--line);line-height:1.3;font-size:.9rem;transition:translate .25s,border-color .25s}
+.sheet .stats div:hover{translate:0 -6px;border-color:var(--accent)}
+.sheet .two>*{min-width:0}
+@media(max-width:760px){#about{padding-inline:12px}.sheet{padding:18px 14px}.sheet .two{grid-template-columns:minmax(0,1fr)}.sheet .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.sheet .stats div{padding:10px 8px;font-size:.75rem;overflow-wrap:anywhere}}
+</style>
+<style>
+#home .bar{justify-content:flex-start;gap:1rem 1.4rem}
+.greet{display:flex;align-items:flex-start;gap:6px}
+.palm{display:inline-block;font-size:3.6rem;line-height:1.2;transform-origin:70% 80%;animation:wave 2.4s ease-in-out infinite}
+@keyframes wave{0%,60%,100%{rotate:0deg}10%,30%,50%{rotate:18deg}20%,40%{rotate:-10deg}}
+.bubble{background:var(--accent);color:var(--on);font-weight:700;padding:.2rem .8rem;border-radius:99px 99px 99px 4px;animation:pop 2.4s ease-in-out infinite}
+@keyframes pop{15%{scale:1.15}30%{scale:1}}
+.intro{flex-basis:100%;display:grid;grid-template-columns:1fr 1fr;gap:.8rem 2.5rem;font-size:1.02rem}
+.intro b{color:var(--accent)}.intro a{color:var(--ink);font-weight:700;text-decoration-color:var(--accent);text-underline-offset:4px}
+.open{display:flex;align-items:center;gap:10px;margin-right:auto;font-weight:700;border:1px solid #4ade8066;background:#4ade801a;border-radius:99px;padding:.55rem 1.1rem}
+.open::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 12px #4ade80}
+@media(max-width:860px){.intro{grid-template-columns:1fr}.open{border-radius:16px}}
+@media(prefers-reduced-motion:reduce){.palm{animation:wave 2.4s ease-in-out infinite!important}}
+</style>
+<style>
+#resume{scroll-margin-top:70px}.cv-acts{margin:1rem 0 1.6rem}
+.cv{display:flex;flex-wrap:wrap;gap:20px}
+.cv img{width:min(440px,100%);height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+@media(max-width:420px){nav a{padding-inline:.35rem!important;font-size:.75rem!important}}
+</style>
+<style>
+.cv-acts{display:flex;flex-wrap:wrap;gap:10px}
+button.btn{cursor:pointer;font-family:inherit}
+.cv button{padding:0;border:0;background:none;cursor:zoom-in;width:min(280px,100%);border-radius:12px;transition:transform .2s}
+.cv button:hover{transform:translateY(-6px)}.cv button img{width:100%;display:block}
+#cvbox{margin:auto;width:min(860px,96vw);max-height:92vh;overflow:auto;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+#cvbox::backdrop{background:#000b}
+.cvbar{position:sticky;top:0;display:flex;justify-content:flex-end;gap:10px;padding:12px;background:var(--panel)}
+#cvbox .pages{padding:0 12px 12px;display:grid;gap:12px}#cvbox img{width:100%;height:auto;display:block;border-radius:8px}
+html:has(#cvbox[open]){overflow:hidden}
+</style>
+<style>.pg{position:relative}.pg a{position:absolute;border-radius:3px}.pg a:hover,.pg a:focus-visible{background:#ffb02040;outline:2px solid #ffb020}</style>
+<style>#resume h2{display:table;margin-inline:auto;text-align:center}.cv-acts,.cv{justify-content:center}.cv{gap:28px}.cv button{width:min(440px,100%)}</style>
+<style>
+.cv-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;max-width:1040px;margin:1.6rem auto 0;align-items:stretch}
+.cv-grid .cv{display:block}.cv-grid .cv button{width:100%}
+.cv-side{display:flex;flex-direction:column;gap:14px;text-align:left}
+.cv-lead{font-size:1.5rem;font-weight:700}
+.cv-side ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;flex:1}
+.cv-side li{flex:1;display:flex;flex-direction:column;justify-content:center;padding:.8rem 1.1rem;border-radius:14px;border:1px solid var(--line);border-left:5px solid var(--c);background:linear-gradient(100deg,color-mix(in srgb,var(--c) 16%,var(--panel)),var(--panel) 70%);transition:transform .2s,box-shadow .2s}
+.cv-side li:hover{transform:translateX(6px);box-shadow:0 8px 28px color-mix(in srgb,var(--c) 30%,transparent)}
+.cv-side h3{margin:0 0 .2rem;font-size:1rem;color:var(--c)}.cv-side p{margin:0}.cv-side .cv-lead{margin:0}
+.cv-side .cv-acts{margin:0;justify-content:flex-start}
+@media(max-width:760px){.cv-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div id="glow"></div>
+
+<style>
+nav{position:fixed;z-index:10;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:6px;border-radius:99px;background:color-mix(in srgb,var(--panel) 75%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);white-space:nowrap}
+nav a{padding:.35rem .9rem;border-radius:99px;text-decoration:none;font-size:.9rem;font-weight:500}
+nav a.on{background:var(--accent);color:var(--on)}
+@media(max-width:480px){nav{gap:0;padding:4px}nav a{padding:.3rem .36rem;font-size:.72rem}}
+</style>
+<nav aria-label="Sections"><a href="#home">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#journey">Experience</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+
+<style>
+#home{min-height:0;padding:0 0 30px;overflow:hidden;isolation:isolate}
+.top{position:relative;height:max(100vh,640px);height:max(100svh,640px)}
+.word{position:absolute;top:92px;width:100%;text-align:center;font-size:19vw;white-space:nowrap;animation:rise 1s cubic-bezier(.2,.8,.2,1) both;transform-origin:bottom}
+.word span{display:inline-block;background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 55%,#fff),var(--accent) 60%,color-mix(in srgb,var(--accent) 45%,var(--bg)));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes rise{from{transform:scaleY(0)}}
+.halo{position:absolute;left:50%;bottom:0;translate:-50% 0;width:min(900px,120vw);height:80%;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 38%,transparent),transparent);animation:pulse 6s ease-in-out infinite}
+.orbit{position:absolute;left:50%;bottom:8px;height:calc(100% - 60px);aspect-ratio:1;translate:-50% 0;border-radius:50%;border:1px dashed color-mix(in srgb,var(--accent) 45%,transparent);animation:turn 40s linear infinite}
+.orbit::before,.orbit::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px var(--accent);left:14%;top:14%}
+.orbit::after{left:auto;top:auto;right:14%;bottom:14%}
+@keyframes turn{to{rotate:360deg}}
+@keyframes pulse{50%{opacity:.6}}
+.person{position:absolute;z-index:2;bottom:90px;left:50%;translate:-50% 0;height:calc(100% - 15vw - 170px);width:min(600px,94vw);object-fit:contain;object-position:bottom;transition:transform .2s ease-out;-webkit-mask-image:linear-gradient(#000 92%,transparent);mask-image:linear-gradient(#000 92%,transparent);animation:arrive 1.4s .55s cubic-bezier(.16,1,.3,1) backwards,breathe 5s 2s ease-in-out infinite;transform-origin:bottom center}
+@keyframes arrive{from{opacity:0;translate:-50% 45%;filter:blur(14px) brightness(2)}}
+@keyframes breathe{50%{scale:1.018}}
+.chip{position:absolute;z-index:3;padding:.7rem 1.1rem;border-radius:16px;background:color-mix(in srgb,var(--panel) 72%,transparent);border:1px solid var(--line);backdrop-filter:blur(10px);font-size:.85rem;color:var(--mute);line-height:1.3;animation:fade .8s var(--d) ease-out backwards,bob 6s var(--d) ease-in-out infinite}
+.chip b{display:block;font-size:1.25rem;color:var(--ink)}
+.c1{left:5%;top:46%;--d:1.4s}.c2{left:9%;top:62%;--d:1.6s}.c3{right:5%;top:46%;--d:1.8s}.c4{right:9%;top:62%;--d:2s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.bar{position:relative;z-index:4;margin:24px 4% 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem 2rem;padding:18px 26px;border-radius:24px;background:color-mix(in srgb,var(--panel) 80%,transparent);border:1px solid var(--line);backdrop-filter:blur(16px);animation:fade .9s 1.2s ease-out backwards}
+.bar h1{font-size:clamp(2.2rem,4.2vw,3.6rem);text-transform:uppercase}
+.bar .who{color:var(--mute);font-size:.95rem}
+.bar .about{flex:1;min-width:240px;max-width:380px;font-size:.98rem}
+.acts{display:flex;gap:10px}
+@keyframes fade{from{opacity:0;translate:0 24px}}
+@media(max-width:900px){.chip{display:none}}
+@media(max-width:760px){.word{top:88px}.person{bottom:90px;height:calc(100% - 15vw - 170px)}.bar{margin:16px 12px 0;padding:16px;gap:.7rem}.bar h1{font-size:2.1rem}}
+</style>
+<section id="home">
+  <div class="top">
+  <div class="halo"></div>
+  <div class="orbit"></div>
+  <div class="word num" aria-hidden="true"><span id="fit">PORTFOLIO</span></div>
+  <img class="person" id="photo" src="photo.webp" alt="Anand Kumar Pandey">
+  <div class="chip c1"><b>SWE Intern</b>Beans.ai, 2026</div>
+  <div class="chip c2"><b>Project admin</b>WOCS 2026</div>
+  <div class="chip c3"><b>About 400</b>LeetCode problems solved</div>
+  <div class="chip c4"><b>30 pull requests</b>24 Pull Requests 2026</div>
+  </div>
+  <div class="bar">
+    <div class="greet"><span class="palm" aria-hidden="true">👋</span><span class="bubble">Hii!</span></div>
+    <div><p class="who">I'm</p><h1>Anand Kumar Pandey</h1></div>
+    <div class="intro">
+      <p>I'm a <b>B.Tech CS student (2024–2028)</b> at Sitare University and SRMU, on a <b>100% Sitare Foundation scholarship</b>. I build with Java, Python and JavaScript, and interned as a <b>Software Engineer at Beans.ai</b> in 2026.</p>
+      <p>I built <a href="https://codeforge-coding.vercel.app/" target="_blank" rel="noopener">CodeForge</a>, a coding practice platform with its own judge, and <a href="https://mergeready.onrender.com/" target="_blank" rel="noopener">MergeReady</a>, a pull request readiness checker. I contribute to open source through Winter of Code Social and run <a href="https://github.com/AnandPandey/pocket-projects" target="_blank" rel="noopener">Pocket Projects</a> as Project Admin.</p>
+    </div>
+    <p class="open">Looking for SWE internships and SDE roles</p>
+    <div class="acts"><a class="btn solid" href="#work">See my work</a><button class="btn" type="button" data-cv>View resume</button><a class="btn" href="https://github.com/AnandPandey" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:1fr 1.15fr;gap:3.5rem}
+.facts{display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--line)}
+.facts dt,.facts dd{padding:.8rem 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mute);padding-right:2rem}.facts dd{text-align:right;font-weight:700}
+.lead{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;font-weight:500}
+.stats{display:flex;gap:2.5rem;margin-top:2.5rem;flex-wrap:wrap}
+.stats b{display:block;font-size:3.6rem;color:var(--accent)}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:2rem}}
+</style>
+<section id="about">
+  <div class="sheet">
+  <h2>About me</h2>
+  <div class="two">
+    <dl class="facts"><dt>Studying</dt><dd>B.Tech, Computer Science</dd><dt>College</dt><dd>Sitare University with SRMU</dd><dt>Based in</dt><dd>Lucknow, India</dd><dt>Batch</dt><dd>2024–2028</dd><dt>Scholarship</dt><dd>100%, Sitare Foundation</dd><dt>CGPA</dt><dd>8.0</dd><dt>Focus</dt><dd>Full-stack development</dd></dl>
+    <div>
+      <p class="lead">I build full-stack products with React, Next.js and Node.js, and I care about the unglamorous parts: messy data, edge cases and code that stays maintainable.</p>
+      <div class="stats"><div><b class="num" data-count="7">7</b>projects</div><div><b class="num" data-count="1">1</b>software internship</div><div><b class="num" data-count="5">5</b>programming languages</div></div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<style>
+#work{overflow:hidden}
+.stage{perspective:1400px;height:470px;touch-action:pan-y;cursor:grab}
+.ring{position:relative;height:100%;transform-style:preserve-3d}
+.card{position:absolute;left:50%;top:0;width:min(340px,80vw);height:450px;margin-left:calc(min(340px,80vw)/-2);background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:.6rem;transition:scale .3s,border-color .3s,box-shadow .3s}
+.card{backface-visibility:hidden}
+.shot{width:100%;object-fit:cover;object-position:top;flex:none;height:165px;border-radius:12px;display:grid;place-items:center;font-size:5rem;color:var(--on);background:var(--accent)}
+.card:nth-child(2) .shot{background:#8f7bff}.card:nth-child(3) .shot{background:#4fd6c0}.card:nth-child(4) .shot{background:#ff7aa2}.card:nth-child(5) .shot{background:#6cb6ff}.card:nth-child(6) .shot{background:#c9e265}.go{display:flex;gap:8px}.go .btn{flex:1;text-align:center}
+.card h3{font-size:1.25rem}.card p{color:var(--mute);font-size:.95rem}.card small{margin-top:auto;font-weight:700}
+.arrows{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:1.5rem}
+</style>
+<section id="work">
+  <h2>Things I've built</h2>
+  <div class="stage" id="stage"><div class="ring" id="ring">
+    <article class="card"><img class="shot" src="poshlearn.webp" alt="Screenshot of POSH Learn"><h3>POSH Learn</h3><p>AI-assisted POSH training and compliance for organizations in India, with scenario lessons, certificates and an HR dashboard.</p><small>AI assistant, English, Hindi and Hinglish</small><div class="go"><a class="btn" href="https://github.com/amansingh1207/POSHLearn" target="_blank" rel="noopener">GitHub</a><a class="btn solid" href="https://app.poshlearn.in/" target="_blank" rel="noopener">Live site</a></div></article>
+    <article class="card"><img class="shot" src="codeforge.webp" alt="Screenshot of CodeForge"><h3>CodeForge</h3><p>A platform for solving, writing and running code in multiple languages.</p><small>Next.js, TypeScript, PostgreSQL, Judge0, Docker</small><div class="go"><a class="btn" href="https://github.com/AnandPandey/CodeForge" target="_blank" rel="noopener">GitHub</a><a class="btn solid" href="https://codeforge-coding.vercel.app/" target="_blank" rel="noopener">Live demo</a></div></article>
+    <article class="card"><img class="shot" src="mergeready.webp" alt="Screenshot of MergeReady"><h3>MergeReady</h3><p>Finds what is still missing on open pull requests, such as labels or a linked issue, before you merge.</p><small>Java, Spring Boot, GitHub API</small><div class="go"><a class="btn" href="https://github.com/AnandPandey/mergeready" target="_blank" rel="noopener">GitHub</a><a class="btn solid" href="https://mergeready.onrender.com/" target="_blank" rel="noopener">Live demo</a></div></article>
+    <article class="card"><img class="shot" src="weather.webp" alt="Screenshot of Weather-Insights"><h3>Weather-Insights</h3><p>Real-time weather data, predictions, air quality insights and interactive dashboards.</p><small>Flask, OpenWeatherMap API, Chart.js</small><div class="go"><a class="btn" href="https://github.com/AnandPandey/Weather-Insights" target="_blank" rel="noopener">GitHub</a><a class="btn solid" href="https://weather-insights-cpsm.onrender.com/" target="_blank" rel="noopener">Live demo</a></div></article>
+    <article class="card"><div class="shot num">⌕</div><h3>Nexus</h3><p>A custom search and ranking engine with a responsive interface and search analytics.</p><small>Python, Flask, PostgreSQL, Chart.js</small><div class="go"><a class="btn" href="https://github.com/AnandPandey/Nexus-Custom-Search-Engine" target="_blank" rel="noopener">GitHub</a></div></article>
+    <article class="card"><img class="shot" src="fintrack.webp" alt="Screenshot of FinTrack"><h3>FinTrack</h3><p>Expense tracking with category-wise insights, interactive charts and reports.</p><small>Flask, PostgreSQL, Chart.js</small><div class="go"><a class="btn" href="https://github.com/AnandPandey/Fin--Track" target="_blank" rel="noopener">GitHub</a><a class="btn solid" href="https://fin-track-dyb4.onrender.com/" target="_blank" rel="noopener">Live demo</a></div></article>
+    <article class="card"><img class="shot" src="calc.webp" alt="Screenshot of CalcInterpreter"><h3>CalcInterpreter</h3><p>An expression interpreter with lexing, parsing, operator precedence and evaluation.</p><small>Java, data structures and algorithms</small><div class="go"><a class="btn" href="https://github.com/AnandPandey/Calc-Interpreter" target="_blank" rel="noopener">GitHub</a><a class="btn solid" href="https://calc-interpreter.onrender.com/" target="_blank" rel="noopener">Live demo</a></div></article>
+  </div></div>
+  <div class="arrows"><button id="prev">Previous project</button><button id="pause">Pause rotation</button><button id="next" class="btn solid">Next project</button></div>
+</section>
+
+<style>
+#globe{position:relative;height:540px;max-width:720px;margin:auto}
+#globe span{position:absolute;left:50%;top:50%;font-weight:700;font-size:clamp(.8rem,2.4vw,1.05rem);white-space:nowrap;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:.35rem .9rem}
+</style>
+<section id="skills">
+  <h2>My skills</h2>
+  <div id="globe"><span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Flask</span><span>Django</span><span>Spring Boot</span><span>REST APIs</span><span>OAuth</span><span>Salesforce</span><span>PostgreSQL</span><span>MySQL</span><span>Prisma</span><span>Git</span><span>Docker</span><span>Linux</span><span>GitHub Actions</span><span>Selenium</span><span>Pandas</span><span>NumPy</span></div>
+</section>
+
+<style>
+.role{font-size:1.3rem;font-weight:700;margin-bottom:2rem}
+.work{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.work li{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:22px}
+.work h3{margin-bottom:.4rem}
+@media(max-width:760px){.work{grid-template-columns:1fr}}
+</style>
+<section id="journey">
+  <h2>Experience</h2>
+  <p class="role">Software Engineering Intern at Beans.ai, 2026</p>
+  <ul class="work">
+    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><h3>CRM data pipelines</h3>Import, mapping and sync for accounts, contacts, opportunities and activities, with deduplication for inconsistent external data.</li>
+    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7M16 8h6M19 5v6"/></svg><h3>Customer success automation</h3>Segmentation, ownership management, follow-up scheduling and escalation logic.</li>
+    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg><h3>Revenue and commission</h3>Business rules turned into calculations, validated against historical data, reconciled and reported.</li>
+    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4zM8 9h8M8 12h5"/></svg><h3>Meeting Intelligence</h3>Ingested meeting data, extracted and categorized action items, and showed them on a team dashboard.</li>
+  </ul>
+  <p class="role" style="margin-top:3rem">Open source and problem solving</p>
+  <ul class="work">
+    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M6 8v8M18 16V9c0-2-1-3-3-3h-3m2-3-3 3 3 3"/></svg><h3>24 Pull Requests 2026</h3><p class="big"><b class="num">30</b> pull requests</p>Sent during the December challenge.</li>
+    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.5 12l2.500 2.500 4.500-5"/></svg><h3>WOCS 2026, project admin</h3>Contributor and project admin in Winter of Code Social. I maintain <a href="https://github.com/AnandPandey/pocket-projects" target="_blank" rel="noopener">Pocket Projects</a>, small beginner-friendly Python programs for new contributors.</li>
+    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 1h13l-3 4 3 4H5"/></svg><h3>ESSoC</h3><p class="big"><b style="font-size:2rem;line-height:1.15">Open source contributor</b></p>Joined ESSoC to build on real codebases and sharpen the craft of collaboration: clear pull requests, thoughtful code review and steady improvement.</li>
+    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Data structures and algorithms</h3><p class="big"><b class="num">~400</b> LeetCode problems</p>Solved, plus NeetCode's Blind 75 and NeetCode 150.</li>
+  </ul>
+</section>
+
+<style>
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem}
+#contact p{max-width:34rem}
+.themes{margin-top:5rem;display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:var(--mute)}
+.themes button{width:34px;height:34px;padding:0;border:2px solid var(--ink)}
+</style>
+<style>
+.talk{display:grid;grid-template-columns:1fr 1.1fr;gap:3.5rem;align-items:start}
+.talk h2{font-size:clamp(3rem,7vw,5.6rem);margin-bottom:1.2rem}
+#contact .themes{margin-top:3rem}
+.frame{padding:2px;border-radius:28px;background:linear-gradient(140deg,var(--accent),var(--line) 40%,var(--line) 65%,var(--accent));box-shadow:0 30px 80px color-mix(in srgb,var(--accent) 18%,transparent)}
+form{background:var(--panel);border-radius:26px;padding:28px;display:grid;gap:1rem}
+form h3{font-size:1.4rem}
+fieldset{border:0;display:flex;flex-wrap:wrap;gap:8px}
+legend{font-weight:700;margin-bottom:.5rem}
+.pick{position:relative}.pick input{position:absolute;opacity:0}
+.pick span{display:block;border:1px solid var(--line);border-radius:99px;padding:.4rem .9rem;font-size:.9rem;cursor:pointer;transition:.2s}
+.pick span:hover{border-color:var(--accent)}
+.pick input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:700}
+.pick input:focus-visible+span{outline:3px solid var(--accent);outline-offset:3px}
+.field{display:grid;gap:.3rem;font-weight:700;font-size:.95rem}
+.field input,.field textarea{font:400 1rem Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;width:100%;transition:border-color .2s,box-shadow .2s}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}
+.send{display:flex;gap:10px;flex-wrap:wrap}
+#note{min-height:1.4em;color:var(--mute);font-size:.9rem}
+@media(max-width:860px){.talk{grid-template-columns:1fr;gap:2rem}form{padding:20px}}
+</style>
+<section id="resume">
+  <h2>Resume</h2>
+  <div class="cv-grid">
+  <div class="cv"><button type="button" data-cv aria-label="Open resume preview"><img src="resume1.webp" alt="Resume of Anand Kumar Pandey: education, experience, projects and skills" width="1158" height="1638" loading="lazy"></button></div>
+  <div class="cv-side"><p class="cv-lead">At a glance</p><ul><li style="--c:#ffb020"><h3>Experience</h3><p>Software Engineering Intern at Beans.ai</p></li><li style="--c:#4cc9f0"><h3>Education</h3><p>B.Tech Computer Science, Sitare University with SRMU. CGPA 8.0</p></li><li style="--c:#ff7aa2"><h3>Open source</h3><p>WOCS 2026 project admin, and 30 pull requests for 24 Pull Requests 2026</p></li><li style="--c:#8ce99a"><h3>Problem solving</h3><p>About 400 LeetCode problems, plus Blind 75 and NeetCode 150</p></li><li style="--c:#b794ff"><h3>Core stack</h3><p>React, Next.js, TypeScript, Node.js, Python, Java, PostgreSQL</p></li></ul>
+  <div class="cv-acts"><button class="btn solid" type="button" data-cv>View resume</button><a class="btn" href="Anand_Kumar_Pandey_Resume.pdf" download="Anand_Kumar_Pandey_Resume.pdf">Download PDF</a></div></div>
+  </div>
+</section>
+<section id="contact">
+  <div class="talk">
+    <div>
+      <h2>Let's build something</h2>
+      <p class="lead">Have a role, project or idea? Write to me.</p>
+      <p id="mail">ap9012928@gmail.com</p>
+      <div class="links"><button class="btn" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/anandpandey20" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/AnandPandey" target="_blank" rel="noopener">GitHub</a></div>
+      <div class="themes">Colour
+    <button style="background:#ffb020" data-c="#ffb020" aria-label="Amber"></button>
+    <button style="background:#ff5747" data-c="#ff5747" aria-label="Red"></button>
+    <button style="background:#4fd6c0" data-c="#4fd6c0" aria-label="Teal"></button>
+    <button style="background:#b49bff" data-c="#b49bff" aria-label="Violet"></button>
+  </div>
+    </div>
+    <div class="frame"><form id="hello">
+      <h3>Send me a message</h3>
+      <fieldset><legend>What's it about?</legend>
+        <label class="pick"><input type="radio" name="topic" value="Job or internship" checked><span>Job or internship</span></label>
+        <label class="pick"><input type="radio" name="topic" value="Project idea"><span>Project idea</span></label>
+        <label class="pick"><input type="radio" name="topic" value="Open source"><span>Open source</span></label>
+        <label class="pick"><input type="radio" name="topic" value="Just saying hi"><span>Just saying hi</span></label>
+      </fieldset>
+      <label class="field">Your name<input id="f-name" autocomplete="name" placeholder="Priya Sharma"></label>
+      <label class="field">Company or college (optional)<input id="f-org" autocomplete="organization" placeholder="Where you're writing from"></label>
+      <label class="field">Your message<textarea id="f-msg" placeholder="Hi Anand, I'd like to talk about..."></textarea></label>
+      <div class="send"><a class="btn solid" id="gmail" target="_blank" rel="noopener">Open in Gmail</a><a class="btn" id="mailto">Use another email app</a><button type="button" class="btn" id="copymsg">Copy message</button></div>
+      <p id="note" role="status">Your email opens with the message filled in. Press send there.</p>
+    </form></div>
+  </div>
+</section>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},load=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+
+addEventListener('pointermove',e=>{
+  root.style.setProperty('--x',e.clientX+'px');root.style.setProperty('--y',e.clientY+'px');
+  if(!calm){const k=e.clientX/innerWidth-.5;$('#photo').style.transform=`translateX(${k*-28}px) perspective(900px) rotateY(${k*9}deg)`}
+});
+
+const paint=c=>root.style.setProperty('--accent',c);
+$$('.themes button').forEach(b=>b.onclick=()=>{paint(b.dataset.c);save('accent',b.dataset.c)});
+if(load('accent'))paint(load('accent'));
+
+
+// project ring: cards circle on their own, and stop while someone is looking at one
+const cards=$$('.card'),n=cards.length,step=360/n,stage=$('#stage');
+let ang=0,goal=null,over=false,held=false,paused=false,down=null,last=0;
+function place(){
+  const w=cards[0].offsetWidth,rad=(w/2)/Math.tan(Math.PI/n)+40;
+  cards.forEach((c,i)=>{
+    const a=i*step+ang,face=Math.cos(a*Math.PI/180);
+    c.style.transform=`translateZ(${-rad}px) rotateY(${a}deg) translateZ(${rad}px)`;
+    c.style.opacity=Math.max(0,.25+.75*face);
+    c.inert=face<.5;
+  });
+}
+function turnTo(a){goal=a;if(calm){ang=a;goal=null}}
+const go=d=>turnTo((Math.round((goal??ang)/step)-d)*step);
+function loop(t){
+  const dt=Math.min(50,t-last);last=t;
+  if(goal!==null){ang+=(goal-ang)*Math.min(1,dt/160);if(Math.abs(goal-ang)<.1){ang=goal;goal=null}}
+  else if(!paused&&!over&&!held&&down===null)ang-=dt*.011;
+  place();requestAnimationFrame(loop);
+}
+$('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
+const toggle=$('#pause'),label=()=>toggle.textContent=paused?'Start rotation':'Pause rotation';
+toggle.onclick=()=>{paused=!paused;label()};label();
+cards.forEach((c,i)=>{
+  const go=c.querySelector('.go');
+  go.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')over=true});
+  go.addEventListener('pointerleave',()=>over=false);
+  c.addEventListener('focusin',e=>{held=e.target.matches(':focus-visible');if(e.target.matches(':focus-visible'))turnTo(ang-((((i*step+ang)%360)+540)%360-180))});
+  c.addEventListener('focusout',()=>held=false);
+});
+addEventListener('keydown',e=>{if(e.target.matches('input,textarea'))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
+stage.onpointerdown=e=>down=e.clientX;
+addEventListener('pointerup',e=>{if(down!==null&&Math.abs(e.clientX-down)>40)go(e.clientX<down?1:-1);down=null});
+addEventListener('pointercancel',()=>down=null);
+place();requestAnimationFrame(loop);
+
+// hover: a glow that follows the pointer across every card
+$$('.card,.work li,.chip,.sheet,.bar').forEach(c=>c.addEventListener('pointermove',e=>{
+  const b=c.getBoundingClientRect();
+  c.style.setProperty('--mx',(e.clientX-b.left)/b.width*100+'%');c.style.setProperty('--my',(e.clientY-b.top)/b.height*100+'%');
+}));
+
+// size the headline to the screen, whatever font loaded
+function fit(){const w=$('.word'),t=$('#fit'),p=$('.person'),H=$('.top').offsetHeight;
+  w.style.fontSize='100px';w.style.fontSize=Math.min(innerWidth*.94/t.offsetWidth,H*.3/w.offsetHeight)*100+'px';
+  // keep the headline just above the head: shrink the photo to fit under it, or lower the headline to meet it
+  const top=76,gap=8,room=H-90-top-w.offsetHeight-gap;p.style.height=room+'px';
+  const shown=Math.min(room,p.offsetWidth*862/900);w.style.top=H-90-shown-gap-w.offsetHeight+'px'}
+fit();document.fonts.ready.then(fit);addEventListener('resize',fit);
+
+// skill globe: points spread evenly on a sphere
+const tags=$$('#globe span'),pts=tags.map((_,i)=>{const y=1-2*(i+.5)/tags.length,r=Math.sqrt(1-y*y),a=i*2.39996;return[Math.cos(a)*r,y,Math.sin(a)*r]});
+let ay=0,speed=.004;
+function globe(){
+  const R=Math.min($('#globe').clientWidth*.4,250);ay+=speed;
+  tags.forEach((t,i)=>{const[x,y,z]=pts[i],X=x*Math.cos(ay)+z*Math.sin(ay),Z=z*Math.cos(ay)-x*Math.sin(ay),s=.75+(Z+1)*.2;
+    t.style.transform=`translate(-50%,-50%) translate(${X*R}px,${y*R}px) scale(${s})`;t.style.opacity=.4+(Z+1)*.3;t.style.zIndex=Math.round((Z+1)*4)});
+  if(!calm)requestAnimationFrame(globe);
+}
+$('#globe').onpointermove=e=>{const b=e.currentTarget.getBoundingClientRect();speed=((e.clientX-b.left)/b.width-.5)*.03};
+globe();
+
+const links=$$('nav a');
+const spy=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+$$('section').forEach(s=>spy.observe(s));
+
+const count=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;count.unobserve(en.target);
+  const el=en.target,n=+el.dataset.count,t0=performance.now();if(calm)return;
+  const tick=t=>{const p=Math.max(0,Math.min(1,(t-t0)/900));el.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}));
+$$('[data-count]').forEach(el=>count.observe(el));
+
+$('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('#mail').textContent);b.textContent='Email copied'}catch(x){b.textContent='Select the address above to copy'}};
+
+// contact form: nothing is sent from this page, it prepares the visitor's own email
+const form=$('#hello'),val=id=>$(id).value.trim();
+function draft(){
+  const topic=form.querySelector('[name=topic]:checked').value,name=val('#f-name'),org=val('#f-org');
+  const subject=topic+(name?' from '+name:''),body=val('#f-msg')+(name?'\n\n'+name:'')+(org?'\n'+org:'');
+  const q=encodeURIComponent,to=$('#mail').textContent;
+  $('#gmail').href=`https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${q(subject)}&body=${q(body)}`;
+  $('#mailto').href=`mailto:${to}?subject=${q(subject)}&body=${q(body)}`;
+  return 'To: '+to+'\nSubject: '+subject+'\n\n'+body;
+}
+function ready(){
+  const missing=!val('#f-name')?'#f-name':!val('#f-msg')?'#f-msg':null;
+  if(missing){$('#note').textContent=missing==='#f-name'?'Add your name first.':'Write a message first.';$(missing).focus()}
+  return !missing;
+}
+form.oninput=draft;form.onsubmit=e=>e.preventDefault();draft();
+['#gmail','#mailto'].forEach(id=>$(id).onclick=e=>{if(!ready())e.preventDefault()});
+$('#copymsg').onclick=async()=>{if(!ready())return;try{await navigator.clipboard.writeText(draft());$('#note').textContent='Message copied. Paste it into any email or chat.'}catch(x){$('#note').textContent='Copying is blocked here. Use one of the email buttons.'}};
+// keep what was typed if the page updates while open
+const keep=['#f-name','#f-org','#f-msg'];
+window.claude?.hot?.snapshot(()=>keep.map(val));
+const restore=d=>{if(Array.isArray(d)){keep.forEach((id,i)=>$(id).value=d[i]||'');draft()}};
+window.claude?.hot?.ready?window.claude.hot.ready(restore):restore(window.claude?.hot?.data);
+</script>
+<dialog id="cvbox" aria-label="Resume preview">
+  <div class="cvbar"><a class="btn solid" href="Anand_Kumar_Pandey_Resume.pdf" download="Anand_Kumar_Pandey_Resume.pdf">Download PDF</a><button class="btn" type="button" id="cvclose">Close</button></div>
+  <div class="pages"><div class="pg"><img src="resume1.webp" alt="Resume of Anand Kumar Pandey: education, experience, projects and skills" width="1158" height="1638" loading="lazy"><a href="mailto:ap9012928@gmail.com" target="_blank" rel="noopener" aria-label="ap9012928@gmail.com" title="mailto:ap9012928@gmail.com" style="left:40.48%;top:9.88%;width:16.70%;height:1.42%"></a><a href="https://www.linkedin.com/in/anandpandey20" target="_blank" rel="noopener" aria-label="LinkedIn" title="https://www.linkedin.com/in/anandpandey20" style="left:58.43%;top:9.88%;width:6.82%;height:1.42%"></a><a href="https://github.com/AnandPandey" target="_blank" rel="noopener" aria-label="GitHub" title="https://github.com/AnandPandey" style="left:66.49%;top:9.88%;width:5.88%;height:1.42%"></a><a href="https://github.com/AnandPandey/CodeForge" target="_blank" rel="noopener" aria-label="CodeForge – Online Coding Practice Platform" title="https://github.com/AnandPandey/CodeForge" style="left:7.09%;top:53.32%;width:43.21%;height:1.70%"></a><a href="https://github.com/AnandPandey/Weather-Insights" target="_blank" rel="noopener" aria-label="Weather-Insights  Full-stack weather p" title="https://github.com/AnandPandey/Weather-Insights" style="left:7.09%;top:58.62%;width:16.06%;height:1.70%"></a><a href="https://github.com/AnandPandey/Nexus-Custom-Search-Engine" target="_blank" rel="noopener" aria-label="Nexus – Custom Search &amp; Ranking Engine  Custom search engine for query-based information" title="https://github.com/AnandPandey/Nexus-Custom-Search-Engine" style="left:7.09%;top:63.92%;width:40.23%;height:1.70%"></a><a href="https://github.com/AnandPandey/Fin--Track" target="_blank" rel="noopener" aria-label="FinTrack – Expense Tracker  Full-stack expense management a" title="https://github.com/AnandPandey/Fin--Track" style="left:7.09%;top:69.22%;width:26.36%;height:1.70%"></a><a href="https://github.com/AnandPandey/Calc-Interpreter" target="_blank" rel="noopener" aria-label="CalcInterpreter – Custom Expression Interpreter  Expression interpreter implementing lexical analysis, pars" title="https://github.com/AnandPandey/Calc-Interpreter" style="left:7.09%;top:72.91%;width:45.84%;height:1.70%"></a></div></div>
+</dialog>
+<script>
+(()=>{const d=document.getElementById('cvbox');
+document.querySelectorAll('[data-cv]').forEach(b=>b.addEventListener('click',()=>{d.showModal();d.scrollTop=0}));
+document.getElementById('cvclose').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close()});})();
+</script>
+<script>
+// Inside claude.ai, plain download links are blocked, so save through the downloads capability. Elsewhere the link works as is.
+if(window.claude&&window.claude.use){
+  const name='Anand_Kumar_Pandey_Resume.pdf';
+  const ready=window.claude.use('downloads');
+  const file=fetch(name).then(r=>{if(!r.ok)throw new Error(r.status);return r.blob()});file.catch(()=>{});
+  document.querySelectorAll('a[download]').forEach(a=>a.addEventListener('click',async e=>{
+    e.preventDefault();const label=a.textContent;
+    const say=t=>{a.textContent=t;setTimeout(()=>a.textContent=label,3000)};
+    try{const d=await ready;if(!d)return say('Download unavailable here');
+      await d.save({filename:name,data:await file});say('Saved')}
+    catch(x){if(x&&x.code!=='declined')say('Could not download')}
+  }));
+}
+</script>
+</body>
+</html>
